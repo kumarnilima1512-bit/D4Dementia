@@ -47,10 +47,10 @@ const closeMenu = () => {
           </select>
           <ChevronDown class="h-4 w-4 text-purple-500" aria-hidden="true" />
         </label>
-        <a href="#contact" class="focus-ring inline-flex min-h-11 items-center gap-2 rounded-full bg-[#6b2cc8] px-6 text-sm font-bold text-white shadow-lg shadow-purple-200 transition hover:-translate-y-0.5 hover:bg-[#5520ad]">
+        <NuxtLink to="/login" class="focus-ring inline-flex min-h-11 items-center gap-2 rounded-full bg-[#6b2cc8] px-6 text-sm font-bold text-white shadow-lg shadow-purple-200 transition hover:-translate-y-0.5 hover:bg-[#5520ad]">
           <UserRound class="h-4 w-4" aria-hidden="true" />
           Login
-        </a>
+        </NuxtLink>
       </div>
 
       <button
@@ -90,10 +90,10 @@ const closeMenu = () => {
             </select>
             <ChevronDown class="h-4 w-4 text-purple-500" aria-hidden="true" />
           </label>
-          <a href="#contact" class="focus-ring inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl bg-[#6b2cc8] px-6 text-sm font-bold text-white" @click="closeMenu">
+          <NuxtLink to="/login" class="focus-ring inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl bg-[#6b2cc8] px-6 text-sm font-bold text-white" @click="closeMenu">
             <UserRound class="h-5 w-5" aria-hidden="true" />
             Login
-          </a>
+          </NuxtLink>
         </div>
       </nav>
     </div>
