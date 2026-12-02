@@ -11,10 +11,15 @@
   },
   "dependencies": {
     "@lucide/vue": "^1.73.0",
+<<<<<<< Updated upstream
     "@prisma/composer": "0.40.0",
     "@prisma/composer-prisma-cloud": "0.40.0",
     "@prisma/orm-postgres": "8.0.0-rc.25",
     "effect": "4.1.4",
+=======
+    "@prisma/client": "6.19.0",
+    "bcryptjs": "^3.0.3",
+>>>>>>> Stashed changes
     "nuxt": "^4.6.4",
     "pg": "^8.22.0",
     "vue": "^3.5.45",
@@ -22,6 +27,7 @@
   },
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^6.14.0",
+<<<<<<< Updated upstream
     "@types/pg": "^8.20.0",
     "prisma": "8.0.0-rc.35"
   },
@@ -30,5 +36,9 @@
     "@effect/platform-node": "4.1.4",
     "@effect/platform-node-shared": "4.1.4",
     "effect": "4.1.4"
+=======
+    "@types/node": "^26.6.11",
+    "prisma": "6.19.0"
+>>>>>>> Stashed changes
   }
 }
